@@ -1,0 +1,47 @@
+{
+  "experiment_id": "E5_baselines",
+  "status": "marginal",
+  "started_at": "2026-06-27T22:10:49.750111",
+  "completed_at": "2026-06-27T22:10:49.811017",
+  "metrics": {
+    "pslm_mean_final_dist": 0.6351987678395566,
+    "moving_avg_mean_final_dist": 0.05454860973756133,
+    "fixed_profile_dist": 0.6374643854913914,
+    "pslm_wins_vs_ma": 0,
+    "num_personas": 5,
+    "per_persona": {
+      "impatient_tech_lead": {
+        "pslm_final_dist": 0.8050315358225973,
+        "moving_avg_final_dist": 0.06602803280344162,
+        "fixed_profile_dist": 0.8093207028119322,
+        "pslm_wins": false
+      },
+      "patient_student": {
+        "pslm_final_dist": 0.570113399984805,
+        "moving_avg_final_dist": 0.06542034660381714,
+        "fixed_profile_dist": 0.570087712549569,
+        "pslm_wins": false
+      },
+      "humorous_creative": {
+        "pslm_final_dist": 0.5303485120899953,
+        "moving_avg_final_dist": 0.04538642900836382,
+        "fixed_profile_dist": 0.5338539126015656,
+        "pslm_wins": false
+      },
+      "analytical_researcher": {
+        "pslm_final_dist": 0.7001809492014851,
+        "moving_avg_final_dist": 0.03026084948155891,
+        "fixed_profile_dist": 0.7017834423809101,
+        "pslm_wins": false
+      },
+      "warm_counselor": {
+        "pslm_final_dist": 0.5703194420989004,
+        "moving_avg_final_dist": 0.06564739079062515,
+        "fixed_profile_dist": 0.5722761571129799,
+        "pslm_wins": false
+      }
+    }
+  },
+  "raw_data": null,
+  "notes": "Baselines: PSLM=0.6352, MA=0.0545, Fixed=0.6375"
+}

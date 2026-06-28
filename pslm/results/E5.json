@@ -1,0 +1,11 @@
+{
+  "experiment_id": "E5",
+  "status": "failed",
+  "started_at": "2026-06-27T22:10:15.998951",
+  "completed_at": "2026-06-27T22:10:15.998954",
+  "metrics": {
+    "error": "Object of type bool is not JSON serializable"
+  },
+  "raw_data": null,
+  "notes": "Exception: Object of type bool is not JSON serializable"
+}
